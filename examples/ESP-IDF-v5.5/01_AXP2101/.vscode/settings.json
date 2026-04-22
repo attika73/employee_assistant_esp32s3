@@ -1,0 +1,15 @@
+{
+  "idf.currentSetup": "C:\\esp\\v5.5.4\\esp-idf",
+  "idf.openOcdConfigs": [
+    "board/esp32s3-builtin.cfg"
+  ],
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32s3"
+  },
+  "clangd.path": "C:\\Espressif\\tools\\esp-clang\\esp-19.1.2_20250312\\esp-clang\\bin\\clangd.exe",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=**",
+    "--compile-commands-dir=c:\\Work\\ESP32-S3-Touch-AMOLED-1.75\\examples\\ESP-IDF-v5.5\\01_AXP2101\\build"
+  ]
+}
